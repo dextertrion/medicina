@@ -1,0 +1,266 @@
+
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9; /* Fondo muy claro */
+    color: #333;
+}
+
+/* 1. CABECERA (HEADER) */
+header {
+    background-color: #28a745; /* Color azul para confianza */
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* El logo principal, que ahora contiene el título y el subtítulo */
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    /* Usamos 'line-height: 1.2;' para que el texto principal no quede demasiado separado */
+    line-height: 1.2; 
+}
+
+/* El nuevo subtítulo "medicina" */
+.subtitulo {
+    display: block; /* Fuerza a que ocupe toda la línea y salte a la de abajo */
+    font-size: 0.6em; /* Lo hace más pequeño en relación con el texto principal */
+    font-weight: normal; /* Lo hace más delgado */
+    margin-top: 2px; /* Espacio mínimo para separarlo del texto superior */
+    text-transform: uppercase; /* Opcional: ponerlo en mayúsculas */
+    letter-spacing: 1px; /* Opcional: darle un poco de espacio entre letras */
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #0056b3;
+}
+
+/* 2. SECCIÓN PRINCIPAL (HERO) */
+.hero {
+    background-image: url(./fondo.jpg); /* Color gris claro para contraste */
+  background-size: cover;          /* 2. ESCALADO: La imagen cubre todo el contenedor */
+    background-position: center center; /* 3. POSICIÓN: Centra la imagen */
+    background-repeat: no-repeat;    /* 4. REPETICIÓN: Evita que la imagen se duplique */
+
+    /* --- PROPIEDADES PARA EL TAMAÑO (Altura) --- */
+    min-height: 85vh; /* 5. ALTURA: Ocupa el 85% de la altura de la vista (viewport height) */
+    
+    /* --- PROPIEDADES EXISTENTES (modificadas para visibilidad) --- */
+    padding: 60px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    
+    /* Opcional: Agregar una capa semitransparente para que el texto se lea mejor */
+    position: relative; 
+    z-index: 1; /* Asegura que el contenido esté sobre la capa */
+    color: white; /* Cambia el color del texto a blanco para contraste */
+        
+}
+
+.hero h1 {
+    color: #007bff;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #28a745; /* Color verde para acción positiva */
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #1e7e34;
+}
+
+/* Pilares de Prevención */
+.pilares {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto 40px;
+}
+
+.pilar-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 30%;
+}
+
+/* 3. CONTENIDO GENERAL */
+.contenido-seccion {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.contenido-seccion h2 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+article {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #28a745;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* 4. ESTILOS DEL REPOSITORIO (NUEVO) */
+
+.repositorio-container {
+    background-color: #ffffff;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.repositorio-grid {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.repositorio-item {
+    flex: 1; /* Ocupa el mismo ancho */
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.repositorio-item h3 {
+    color: #1a5e95; /* Azul oscuro para los títulos de sección */
+    font-size: 1.4em;
+    margin-top: 0;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.intro-text {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.recursos-list, .servicios-list {
+    list-style: none;
+    padding: 0;
+}
+
+.recursos-list li, .servicios-list li {
+    margin-bottom: 10px;
+    padding-left: 15px;
+    position: relative;
+}
+
+.recursos-list li::before, .servicios-list li::before {
+    content: "»"; /* Viñeta simple y limpia */
+    color: #28a745;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    position: absolute;
+    left: 0;
+}
+
+.recursos-list a, .servicios-list a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.2s;
+}
+
+.recursos-list a:hover, .servicios-list a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+
+/* 5. PIE DE PÁGINA (FOOTER) */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.disclaimer {
+    font-size: 0.8em;
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+.enlaces-utiles a {
+    color: #8cafff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+/* Media Query para hacerlo Responsivo (ajustable a móviles) */
+@media (max-width: 768px) {
+    .pilares {
+        flex-direction: column;
+    }
+
+    .pilar-card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Ajuste para la nueva sección */
+    .repositorio-grid {
+        flex-direction: column;
+    }
+    /* Estilos en styles.css para la cabecera (header) */
+
+
+}
